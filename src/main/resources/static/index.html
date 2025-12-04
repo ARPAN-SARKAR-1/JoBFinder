@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobSwipe - Find Your Match</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header">
+        <h1>JobSwipe</h1>
+        <div class="user-info">
+            <span id="user-name">User</span>
+            <button onclick="logout()">Logout</button>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <div id="card-container">
+            <!-- Cards will be injected here by JS -->
+            <div class="card" id="current-card">
+                <h3 id="card-title">Loading...</h3>
+                <p id="card-subtitle">Please wait</p>
+                <div class="card-details">
+                    <p id="card-desc"></p>
+                    <p id="card-skills"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button id="left-btn" class="swipe-btn left">❌</button>
+            <button id="right-btn" class="swipe-btn right">✔</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

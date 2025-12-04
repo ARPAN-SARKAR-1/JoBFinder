@@ -1,0 +1,104 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+.header {
+    width: 100%;
+    background-color: #fff;
+    padding: 15px 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.header h1 {
+    margin: 0;
+    color: #ff4b4b;
+}
+
+.main-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+#card-container {
+    position: relative;
+    width: 300px;
+    height: 400px;
+    margin-bottom: 20px;
+}
+
+.card {
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    position: absolute;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.card h3 {
+    margin-top: 0;
+    font-size: 24px;
+    color: #333;
+}
+
+.card-details {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.swipe-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    transition: transform 0.2s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+
+.swipe-btn:hover {
+    transform: scale(1.1);
+}
+
+.left {
+    background-color: #fff;
+    color: #ff4b4b;
+    border: 2px solid #ff4b4b;
+}
+
+.right {
+    background-color: #fff;
+    color: #4caf50;
+    border: 2px solid #4caf50;
+}
